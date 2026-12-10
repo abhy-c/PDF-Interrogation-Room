@@ -1,5 +1,7 @@
 # Project AskDoc: Interactive PDF Query Tool leveraging RAGs using Langchain
 
+[Built by Abhyudai Chauhan](https://abhy-c.github.io/)
+
 [Portfolio case study](https://abhy-c.github.io/projects/askdoc)
 
 AskDoc is a Streamlit-based application designed to enable users to upload PDF files and interactively query their content. It leverages creating a RAG using Langchain with local LLM 'Llama-3.2-1B-Instruct' and FAISS vector storage to provide accurate answers to user queries, making document analysis intuitive and efficient.
@@ -49,4 +51,6 @@ streamlit run chat.py
 
 ## License
 
-MIT. Keep the copyright and permission notices when distributing the code or substantial portions of it. See [LICENSE](LICENSE).
+This release uses the [Common Public Attribution License 1.0](LICENSE). Exhibit B specifies the on-screen credit and portfolio link for covered graphical interfaces, including in larger works.
+
+The [earlier release](https://github.com/abhy-c/PDF-Interrogation-Room/tree/715fa500b053ff522eda8188c0b870a0d206f3e9) was published under the [MIT license](LICENSE-MIT). That file preserves the prior terms and copyright notices.

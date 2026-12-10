@@ -234,6 +234,7 @@ def main():
     # load_dotenv()
     st.set_page_config(page_title="AskDoc: Ask your PDF")
     st.header("AskDoc")
+    st.markdown("[Built by Abhyudai Chauhan](https://abhy-c.github.io/)")
     global CHAT_HISTORY
     print("Initial Global Chat History", CHAT_HISTORY)
     
@@ -300,5 +301,6 @@ if __name__ == '__main__':
         # Authentication failed, handle the error
         st.set_page_config(page_title="AskDoc: Ask your PDF")
         st.header("AskDoc")
+        st.markdown("[Built by Abhyudai Chauhan](https://abhy-c.github.io/)")
         logger.warning("Authentication failed. Please check your HF_TOKEN.")
         st.warning("Unable to authenticate with Hugging Face. Please provide a valid token.")
